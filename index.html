@@ -1,261 +1,956 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Massage by Gayane | Professional Massage in Yerevan</title>
 
-<title>Massage by Gayane</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-<!-- Icons (Font Awesome CDN) -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-<style>
-/* ================= GLOBAL STYLES ================= */
-body {
-    margin: 0;
-    font-family: 'Poppins', sans-serif;
-    background: #f9f9f9;
-    color: #333;
-}
-
-h1, h2, h3 {
-    margin: 0;
-}
-
-section {
-    padding: 60px 20px;
-}
-
-.container {
-    max-width: 1100px;
-    margin: auto;
-}
-
-/* ================= HERO SECTION ================= */
-.hero {
-    position: relative;
-    height: 90vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    color: white;
-}
-
-.hero video {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    top: 0;
-    left: 0;
-    z-index: -1;
-}
-
-.hero-overlay {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    background: rgba(0,0,0,0.5);
-    top: 0;
-    left: 0;
-}
-
-.hero-content {
-    z-index: 2;
-}
-
-.hero h1 {
-    font-size: 48px;
-}
-
-.hero p {
-    margin: 15px 0;
-    font-size: 18px;
-}
-
-/* CTA Button */
-.btn {
-    background: #d4af37;
-    color: white;
-    padding: 12px 25px;
-    text-decoration: none;
-    border-radius: 30px;
-    transition: 0.3s;
-}
-
-.btn:hover {
-    background: #b8962e;
-}
-
-/* ================= ABOUT ================= */
-.about {
-    text-align: center;
-}
-
-.about p {
-    max-width: 700px;
-    margin: 20px auto;
-}
-
-/* ================= SERVICES ================= */
-.services {
-    background: #fff;
-}
-
-.service-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
-}
-
-.service {
-    background: #f3f3f3;
-    padding: 20px;
-    border-radius: 12px;
-    transition: 0.3s;
-}
-
-.service:hover {
-    transform: translateY(-5px);
-}
-
-/* ================= VIDEOS ================= */
-.videos video {
-    width: 100%;
-    border-radius: 12px;
-    margin-bottom: 20px;
-}
-
-/* ================= CONTACT ================= */
-.contact {
-    text-align: center;
-}
-
-.socials a {
-    margin: 10px;
-    font-size: 24px;
-    color: #333;
-    transition: 0.3s;
-}
-
-.socials a:hover {
-    color: #d4af37;
-}
-
-/* ================= FOOTER ================= */
-footer {
-    text-align: center;
-    padding: 20px;
-    background: #111;
-    color: white;
-}
-
-/* ================= MOBILE ================= */
-@media (max-width: 768px) {
-    .hero h1 {
-        font-size: 32px;
+  <style>
+    /* =========================
+       Global Styles
+    ========================== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
     }
-}
-</style>
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #2f2926;
+      background: #fffaf6;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 90px 0;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.15;
+      margin-bottom: 18px;
+      color: #241c19;
+    }
+
+    .section-text {
+      max-width: 680px;
+      color: #76675f;
+      font-size: 1.05rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 24px;
+      border-radius: 999px;
+      font-weight: 700;
+      transition: 0.3s ease;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: #c98f73;
+      color: #fff;
+      box-shadow: 0 14px 28px rgba(201, 143, 115, 0.32);
+    }
+
+    .btn-primary:hover {
+      background: #b97c61;
+      transform: translateY(-3px);
+      box-shadow: 0 18px 35px rgba(201, 143, 115, 0.42);
+    }
+
+    .btn-secondary {
+      background: #fff;
+      color: #3a2f2a;
+      border: 1px solid #ead8cc;
+    }
+
+    .btn-secondary:hover {
+      background: #fff1e9;
+      transform: translateY(-3px);
+    }
+
+    /* =========================
+       Header / Navigation
+    ========================== */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 250, 246, 0.88);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(232, 211, 199, 0.7);
+    }
+
+    .navbar {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #2b211d;
+    }
+
+    .logo span {
+      color: #c98f73;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #6e5e57;
+    }
+
+    .nav-links a {
+      transition: 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: #c98f73;
+    }
+
+    /* =========================
+       Hero Section
+    ========================== */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 90px 0 70px;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #f3cdb9 0%, rgba(243, 205, 185, 0) 70%);
+      top: -160px;
+      right: -170px;
+      z-index: -1;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      align-items: center;
+      gap: 54px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff;
+      border: 1px solid #ead8cc;
+      color: #9a6f5c;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 24px rgba(70, 50, 40, 0.06);
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3rem, 8vw, 5.8rem);
+      line-height: 0.96;
+      letter-spacing: -2px;
+      color: #241c19;
+      margin-bottom: 26px;
+    }
+
+    .hero h1 span {
+      color: #c98f73;
+    }
+
+    .hero p {
+      max-width: 620px;
+      color: #716159;
+      font-size: 1.12rem;
+      margin-bottom: 34px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .hero-card {
+      position: relative;
+      border-radius: 34px;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 28px 70px rgba(65, 42, 32, 0.16);
+      border: 1px solid rgba(234, 216, 204, 0.9);
+    }
+
+    .hero-card video {
+      width: 100%;
+      height: 560px;
+      object-fit: cover;
+    }
+
+    .floating-card {
+      position: absolute;
+      left: 22px;
+      bottom: 22px;
+      right: 22px;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      border-radius: 24px;
+      padding: 18px;
+      box-shadow: 0 16px 36px rgba(50, 35, 28, 0.14);
+    }
+
+    .floating-card strong {
+      display: block;
+      font-size: 1.05rem;
+      color: #2b211d;
+      margin-bottom: 4px;
+    }
+
+    .floating-card span {
+      color: #7c6b63;
+      font-size: 0.92rem;
+    }
+
+    /* =========================
+       About Section
+    ========================== */
+    .about {
+      background: #fff;
+      border-top: 1px solid #f0dfd4;
+      border-bottom: 1px solid #f0dfd4;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .about-media {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .about-media video {
+      height: 360px;
+      object-fit: cover;
+      border-radius: 28px;
+      box-shadow: 0 18px 42px rgba(55, 35, 28, 0.12);
+    }
+
+    .about-media video:nth-child(2) {
+      margin-top: 42px;
+    }
+
+    .about-content p {
+      margin-bottom: 18px;
+      color: #716159;
+      font-size: 1.04rem;
+    }
+
+    .about-list {
+      margin-top: 26px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .about-list div {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #4f433d;
+      font-weight: 600;
+    }
+
+    .about-list i {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff1e9;
+      color: #c98f73;
+    }
+
+    /* =========================
+       Services / Benefits Section
+    ========================== */
+    .services {
+      background: linear-gradient(180deg, #fffaf6 0%, #fff3eb 100%);
+    }
+
+    .services-header {
+      text-align: center;
+      margin-bottom: 46px;
+    }
+
+    .services-header .section-text {
+      margin: 0 auto;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid #ead8cc;
+      border-radius: 28px;
+      padding: 30px;
+      transition: 0.3s ease;
+      box-shadow: 0 14px 34px rgba(70, 45, 36, 0.06);
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 24px 48px rgba(70, 45, 36, 0.12);
+      border-color: #dfb7a1;
+    }
+
+    .service-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 18px;
+      background: #fff1e9;
+      color: #c98f73;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      margin-bottom: 22px;
+    }
+
+    .service-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: #2b211d;
+    }
+
+    .service-card p {
+      color: #7a6961;
+      font-size: 0.98rem;
+    }
+
+    /* =========================
+       Experience Section
+    ========================== */
+    .experience {
+      background: #2b211d;
+      color: #fff;
+      padding: 80px 0;
+    }
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .experience h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 5vw, 3.1rem);
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .experience p {
+      color: #ddcfc8;
+      max-width: 560px;
+      margin-bottom: 28px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .stat-card {
+      padding: 24px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .stat-card strong {
+      display: block;
+      font-size: 1.7rem;
+      color: #f3cdb9;
+      margin-bottom: 4px;
+    }
+
+    .stat-card span {
+      color: #d7c7bf;
+      font-size: 0.92rem;
+    }
+
+    .experience-video video {
+      border-radius: 30px;
+      height: 430px;
+      width: 100%;
+      object-fit: cover;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.35);
+    }
+
+    /* =========================
+       Contact Section
+    ========================== */
+    .contact {
+      background: #fff;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 36px;
+      align-items: stretch;
+    }
+
+    .contact-info,
+    .contact-card {
+      border-radius: 32px;
+      padding: 36px;
+      border: 1px solid #ead8cc;
+      background: #fffaf6;
+      box-shadow: 0 18px 42px rgba(70, 45, 36, 0.07);
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-top: 22px;
+      color: #66564f;
+    }
+
+    .contact-item i {
+      width: 42px;
+      height: 42px;
+      flex: 0 0 42px;
+      border-radius: 50%;
+      background: #fff1e9;
+      color: #c98f73;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .contact-item strong {
+      display: block;
+      color: #2b211d;
+      margin-bottom: 2px;
+    }
+
+    .social-buttons {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .social-btn {
+      padding: 18px;
+      border-radius: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-weight: 800;
+      color: #fff;
+      transition: 0.3s ease;
+    }
+
+    .social-btn:hover {
+      transform: translateY(-5px);
+      filter: brightness(1.05);
+    }
+
+    .whatsapp {
+      background: #25D366;
+    }
+
+    .instagram {
+      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+    }
+
+    .facebook {
+      background: #1877F2;
+    }
+
+    .contact-card {
+      background: linear-gradient(135deg, #fff3eb, #ffffff);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .contact-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin-bottom: 14px;
+      color: #2b211d;
+    }
+
+    .contact-card p {
+      color: #716159;
+      margin-bottom: 26px;
+    }
+
+    .contact-card .btn {
+      width: fit-content;
+    }
+
+    /* =========================
+       Footer
+    ========================== */
+    footer {
+      padding: 30px 0;
+      background: #241c19;
+      color: #d8c8c0;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+
+    footer span {
+      color: #f3cdb9;
+    }
+
+    /* =========================
+       Responsive Design
+    ========================== */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-grid,
+      .experience-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 60px;
+      }
+
+      .hero-card video {
+        height: 460px;
+      }
+
+      .service-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .section {
+        padding: 70px 0;
+      }
+
+      .hero h1 {
+        letter-spacing: -1px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .about-media {
+        grid-template-columns: 1fr;
+      }
+
+      .about-media video:nth-child(2) {
+        margin-top: 0;
+      }
+
+      .service-grid,
+      .stats,
+      .social-buttons {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-info,
+      .contact-card {
+        padding: 28px;
+      }
+
+      .hero-card video,
+      .about-media video,
+      .experience-video video {
+        height: 380px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<!-- ================= HERO SECTION ================= -->
-<section class="hero">
-    <video autoplay muted loop>
-        <source src="https://cdn.shopify.com/videos/c/o/v/c1c49c89a7234c86b2e0e56bffb013c1.mp4" type="video/mp4">
-    </video>
-    <div class="hero-overlay"></div>
+  <!-- =========================
+       Header
+  ========================== -->
+  <header>
+    <div class="container navbar">
+      <a href="#" class="logo">Massage by <span>Gayane</span></a>
 
-    <div class="hero-content">
-        <h1>Massage by Gayane</h1>
-        <p>Relax. Restore. Rebalance your body and mind.</p>
-        <a href="#contact" class="btn">Book Now</a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Massages</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-</section>
+  </header>
 
-<!-- ================= ABOUT SECTION ================= -->
-<section class="about">
-    <div class="container">
-        <h2>About</h2>
-        <p>
-            Professional massage therapy designed to relieve stress, improve circulation, 
-            and bring deep relaxation. Each session is tailored to your needs to help you 
-            feel balanced and renewed.
-        </p>
-    </div>
-</section>
+  <!-- =========================
+       Hero Section
+  ========================== -->
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fa-solid fa-spa"></i>
+            Professional massage in Yerevan
+          </div>
 
-<!-- ================= SERVICES SECTION ================= -->
-<section class="services">
-    <div class="container">
-        <h2 style="text-align:center;">Services</h2>
+          <h1>Relax. Restore. Feel <span>renewed.</span></h1>
+
+          <p>
+            Discover a calm and professional massage experience by Gayane,
+            designed to release tension, improve body comfort, and help you
+            feel lighter after every session.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/37498308083" target="_blank">
+              <i class="fa-brands fa-whatsapp"></i>
+              Book on WhatsApp
+            </a>
+
+            <a class="btn btn-secondary" href="#services">
+              View Massage Types
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <video autoplay muted loop playsinline>
+            <source src="https://cdn.shopify.com/videos/c/o/v/c1c49c89a7234c86b2e0e56bffb013c1.mp4" type="video/mp4">
+          </video>
+
+          <div class="floating-card">
+            <strong>Personalized care for your body</strong>
+            <span>Relaxing, therapeutic, and targeted massage sessions.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         About Section
+    ========================== -->
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <video autoplay muted loop playsinline>
+            <source src="https://cdn.shopify.com/videos/c/o/v/738d1813638444d5a16b306b77ae9f78.mp4" type="video/mp4">
+          </video>
+
+          <video autoplay muted loop playsinline>
+            <source src="https://cdn.shopify.com/videos/c/o/v/79434330ad0441aa8ab23f137fa2def6.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <div class="about-content">
+          <h2 class="section-title">A peaceful massage experience made for real results.</h2>
+
+          <p>
+            Massage by Gayane offers a warm, clean, and relaxing environment where
+            every session is focused on comfort, care, and proper technique.
+          </p>
+
+          <p>
+            Whether you want to reduce muscle tension, relax after a stressful week,
+            or simply take care of yourself, each massage can be adjusted to your needs.
+          </p>
+
+          <div class="about-list">
+            <div>
+              <i class="fa-solid fa-check"></i>
+              Calm, private, and comfortable atmosphere
+            </div>
+
+            <div>
+              <i class="fa-solid fa-check"></i>
+              Different massage styles for different needs
+            </div>
+
+            <div>
+              <i class="fa-solid fa-check"></i>
+              Easy booking through WhatsApp, Instagram, or Facebook
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         Services / Benefits Section
+    ========================== -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="services-header">
+          <h2 class="section-title">Massage types and benefits</h2>
+          <p class="section-text">
+            Choose the massage style that matches your body, mood, and goal.
+            These are sample service options that can be changed later.
+          </p>
+        </div>
 
         <div class="service-grid">
-            <div class="service">
-                <h3>Relaxing Massage</h3>
-                <p>Gentle techniques to reduce stress and promote relaxation.</p>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-leaf"></i>
             </div>
+            <h3>Relaxing Massage</h3>
+            <p>
+              A soft and calming massage designed to reduce stress, relax the body,
+              and improve your overall mood.
+            </p>
+          </div>
 
-            <div class="service">
-                <h3>Deep Tissue Massage</h3>
-                <p>Targets deeper muscle layers to relieve tension and pain.</p>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-hand-holding-heart"></i>
             </div>
+            <h3>Therapeutic Massage</h3>
+            <p>
+              Focused on tired muscles, body tension, and areas that need deeper,
+              more careful attention.
+            </p>
+          </div>
 
-            <div class="service">
-                <h3>Anti-Cellulite Massage</h3>
-                <p>Helps improve skin tone and reduce cellulite appearance.</p>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-person"></i>
             </div>
+            <h3>Back & Neck Massage</h3>
+            <p>
+              Ideal for people with shoulder, neck, and back tightness from work,
+              stress, or daily posture.
+            </p>
+          </div>
 
-            <div class="service">
-                <h3>Therapeutic Massage</h3>
-                <p>Focuses on healing and improving body function.</p>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-fire"></i>
             </div>
+            <h3>Deep Tissue Massage</h3>
+            <p>
+              A stronger massage option for deeper muscle tension and a more
+              intensive body recovery experience.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-droplet"></i>
+            </div>
+            <h3>Aroma Massage</h3>
+            <p>
+              A gentle massage with a relaxing atmosphere, perfect for full-body
+              calmness and self-care.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-gift"></i>
+            </div>
+            <h3>Gift Session</h3>
+            <p>
+              A beautiful wellness gift idea for someone who deserves relaxation,
+              care, and a peaceful experience.
+            </p>
+          </div>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<!-- ================= VIDEOS SECTION ================= -->
-<section class="videos">
-    <div class="container">
-        <h2 style="text-align:center;">Experience</h2>
+    <!-- =========================
+         Experience Section
+    ========================== -->
+    <section class="experience">
+      <div class="container experience-grid">
+        <div>
+          <h2>Designed to help you feel lighter, calmer, and more comfortable.</h2>
 
-        <video controls>
-            <source src="https://cdn.shopify.com/videos/c/o/v/738d1813638444d5a16b306b77ae9f78.mp4" type="video/mp4">
-        </video>
+          <p>
+            From the first touch to the final moment of relaxation, the goal is
+            simple: give your body time to rest, recover, and recharge.
+          </p>
 
-        <video controls>
-            <source src="https://cdn.shopify.com/videos/c/o/v/79434330ad0441aa8ab23f137fa2def6.mp4" type="video/mp4">
-        </video>
-    </div>
-</section>
+          <div class="stats">
+            <div class="stat-card">
+              <strong>01</strong>
+              <span>Personal approach</span>
+            </div>
 
-<!-- ================= CONTACT SECTION ================= -->
-<section id="contact" class="contact">
-    <div class="container">
-        <h2>Contact</h2>
+            <div class="stat-card">
+              <strong>02</strong>
+              <span>Relaxing space</span>
+            </div>
 
-        <p><strong>Address:</strong> Sasuntsi David Square 2, Nur Plaza, Yerevan</p>
-        <p><strong>Phone / WhatsApp:</strong> +374 98 308083</p>
-
-        <!-- Social Icons -->
-        <div class="socials">
-            <a href="https://wa.me/37498308083" target="_blank"><i class="fab fa-whatsapp"></i></a>
-            <a href="https://www.instagram.com/massagebygayane" target="_blank"><i class="fab fa-instagram"></i></a>
-            <a href="https://www.facebook.com/share/1ChnAG8ghS/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook"></i></a>
+            <div class="stat-card">
+              <strong>03</strong>
+              <span>Easy booking</span>
+            </div>
+          </div>
         </div>
-    </div>
-</section>
 
-<!-- ================= FOOTER ================= -->
-<footer>
-    <p>© 2026 Massage by Gayane. All rights reserved.</p>
-</footer>
+        <div class="experience-video">
+          <video autoplay muted loop playsinline>
+            <source src="https://cdn.shopify.com/videos/c/o/v/c1c49c89a7234c86b2e0e56bffb013c1.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         Contact Section
+    ========================== -->
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2 class="section-title">Book your session</h2>
+
+          <p class="section-text">
+            Contact Massage by Gayane directly through WhatsApp, Instagram, or Facebook.
+          </p>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Address</strong>
+              <a href="https://www.google.com/maps/search/?api=1&query=Sasuntsi+David+Square+2+Nur+Plaza+Yerevan" target="_blank">
+                Sasuntsi David Square 2, Nur Plaza, Yerevan
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <a href="https://wa.me/37498308083" target="_blank">
+                +374 98 308083
+              </a>
+            </div>
+          </div>
+
+          <div class="social-buttons">
+            <a class="social-btn whatsapp" href="https://wa.me/37498308083" target="_blank">
+              <i class="fa-brands fa-whatsapp"></i>
+              WhatsApp
+            </a>
+
+            <a class="social-btn instagram" href="https://www.instagram.com/massagebygayane?igsh=MWYzNnZoMGRyaXZ2NQ==" target="_blank">
+              <i class="fa-brands fa-instagram"></i>
+              Instagram
+            </a>
+
+            <a class="social-btn facebook" href="https://www.facebook.com/share/1ChnAG8ghS/?mibextid=wwXIfr" target="_blank">
+              <i class="fa-brands fa-facebook-f"></i>
+              Facebook
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>Your body deserves a pause.</h3>
+
+          <p>
+            Send a message now to ask about available times, massage options,
+            pricing, or to book your appointment.
+          </p>
+
+          <a class="btn btn-primary" href="https://wa.me/37498308083" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+            Message Gayane
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       Footer
+  ========================== -->
+  <footer>
+    <div class="container">
+      © 2026 <span>Massage by Gayane</span>. All rights reserved.
+    </div>
+  </footer>
 
 </body>
 </html>
